@@ -8,7 +8,8 @@
 .m-tabs a:hover { color: var(--ink); }
 .m-tabs a.is-active { color: var(--evergreen); font-weight: 600; border-bottom-color: var(--evergreen); }
 
-.m-section, .m-briefings { margin: 0 0 var(--space-12); scroll-margin-top: 120px; }
+.m-tabs.is-page { margin-top: 0; }
+.m-section { margin: 0 0 var(--space-12); scroll-margin-top: 120px; }
 .m-section > .m-wrap > h2 { font-size: var(--fs-section); padding-bottom: var(--space-2); border-bottom: var(--rule-strong); }
 .m-lede { margin: var(--space-3) 0 var(--space-6); color: var(--text); }
 
@@ -50,3 +51,9 @@
   .m-kpi-value { font-size: 24px; }
   .m-chart { height: 250px; }
 }
+
+// 홈: 표지 아래 시장 지표 페이지로 가는 한 줄 (결정 0033)
+.home-market-link { margin: calc(-1 * var(--space-6)) 0 var(--space-12); padding: var(--space-3) 0; border-top: var(--rule-hairline); border-bottom: var(--rule-hairline); font-size: var(--fs-label); }
+.home-market-link a { color: var(--text); text-decoration: none; font-variant-numeric: tabular-nums; }
+.home-market-link a:hover { color: var(--evergreen); }
+.home-market-link span { color: var(--evergreen); font-weight: 600; margin-right: var(--space-2); }

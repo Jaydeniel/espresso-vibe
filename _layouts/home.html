@@ -12,21 +12,12 @@ layout: default
   <p class="giant-year" aria-hidden="true">{{ year }}</p>
 </section>
 
-<nav class="m-tabs" aria-label="화면 내 섹션">
-  <div class="m-tabs-inner">
-    <a href="#overview" class="is-active">개요</a>
-    <a href="#prices">가격·선물</a>
-    <a href="#trade">교역</a>
-    <a href="#rankings">국가 순위</a>
-    <a href="#stocks">인증 재고</a>
-    <a href="#domestic">국내 산업</a>
-    <a href="#briefings">브리핑</a>
-  </div>
-</nav>
+{%- assign tick = site.data.metrics.market.icip -%}
+{%- if tick %}
+<p class="home-market-link"><a href="{{ '/market/' | relative_url }}"><span>시장 지표</span> I-CIP {{ tick.value }} 센트/파운드 · {{ tick.date }} · 수급·교역·국내 산업 지표 보기 →</a></p>
+{%- endif %}
 
-{% include market.html %}
-
-<section id="briefings" class="m-briefings" aria-labelledby="list-title">
+<section aria-labelledby="list-title">
   <div class="post-list-head">
     <h2 id="list-title">브리핑</h2>
     <p class="note">{{ site.posts.size }}편</p>

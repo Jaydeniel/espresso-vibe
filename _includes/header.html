@@ -3,6 +3,7 @@
     <a class="brand" href="{{ '/' | relative_url }}">{{ site.title }}</a>
     <nav class="site-nav" aria-label="사이트">
       <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>브리핑</a>
+      <a href="{{ '/market/' | relative_url }}"{% if page.url == '/market/' %} aria-current="page"{% endif %}>시장 지표</a>
       <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>소개</a>
     </nav>
   </div>

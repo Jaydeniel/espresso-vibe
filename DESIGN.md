@@ -2,8 +2,8 @@
 
 2026-10-25부터 블로그 디자인은 claude.ai 아티팩트 **"Annual Report"** 디자인 시스템(https://claude.ai/artifact/TEgpXSgSLx16BFEDf5XoiP)을 따른다. 원본은 "인쇄된 연차보고서를 슬라이드로 옮긴" 시스템이고, 여기서는 웹 블로그에 옮겼다. 원본 규칙이 우선하며, 아래 "웹으로 옮기며 바꾼 것"만 예외다. 값은 `_sass/espresso/_tokens.scss`에만 둔다(원본 토큰 이름 그대로).
 
-## 홈 시장 개요 (결정 0031)
-홈은 표지 아래에 ICO 데이터 포털 개요 페이지 구성(섹션 탭 · 지표 · 차트 · 표)을 둔다. 표현은 아래 규칙을 그대로 따른다(`_market.scss`, `_includes/market*.html`, `assets/js/market.js`, Chart.js). 차트 색은 ink·evergreen·chart-2·mint, 탭은 글자와 3px evergreen 밑줄. ICO 이름·로고·문구는 쓰지 않고 출처만 밝힌다.
+## 시장 지표 페이지 (결정 0031·0033)
+`/market/`(`market.md`, `_layouts/market.html`)는 홈과 분리된 시장 지표 화면이다. 홈은 표지 · 시장 지표로 가는 한 줄(I-CIP 최신값) · 브리핑 목록만 둔다. 시장 지표 페이지는 ICO 데이터 포털 개요 페이지 구성(섹션 탭 · 지표 · 차트 · 표)을 둔다. 표현은 아래 규칙을 그대로 따른다(`_market.scss`, `_includes/market*.html`, `assets/js/market.js`, Chart.js). 차트 색은 ink·evergreen·chart-2·mint, 탭은 글자와 3px evergreen 밑줄. ICO 이름·로고·문구는 쓰지 않고 출처만 밝힌다.
 
 ## 원칙 (원본)
 - 흰 배경(`surface`) 위에 **선과 숫자로만** 구조를 만든다. 그림자·그라디언트·둥근 모서리·어두운 배경·3D·파이 차트 없음.
