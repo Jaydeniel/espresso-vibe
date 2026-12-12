@@ -1,6 +1,6 @@
 {
  "v": 2,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "groups": [
   {
    "key": "macro",
@@ -571,7 +571,7 @@
   }
  ],
  "market": {
-  "collected": "2026-12-12",
+  "collected": "2026-12-13",
   "source_url": "https://data.ico.org/overview",
   "icip": {
    "value": "242.55",
